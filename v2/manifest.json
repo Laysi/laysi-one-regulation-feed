@@ -38,6 +38,41 @@
       }
     },
     {
+      "file": "2022-01-18_leave_entitlement.sql",
+      "domain": "leave_entitlement",
+      "version": "2022.1",
+      "effective_from": "2022-01-18",
+      "effective_to": null,
+      "source_note": "勞工請假規則第 3 條、第 7 條；性別平等工作法第 15 條第 5 項及第 6 項、第 20 條（第 15 條自 2022-01-18 施行）；性別平等工作法施行細則第 7 條（自 2022-01-18 施行）",
+      "payload": {
+        "personal": {
+          "max_yearly_days": "14"
+        },
+        "family_care": {
+          "ratio": "0",
+          "max_yearly_days": "7"
+        },
+        "paternity": {
+          "ratio": "1",
+          "days_per_event": "7",
+          "window_days": "15",
+          "same_birth_within_days": "150"
+        },
+        "bereavement": {
+          "days_per_event": {
+            "parent": "8",
+            "spouse": "8",
+            "grandparent": "6",
+            "child": "6",
+            "spouse_parent": "6",
+            "great_grandparent": "3",
+            "sibling": "3",
+            "spouse_grandparent": "3"
+          }
+        }
+      }
+    },
+    {
       "file": "2025-01-01_occupational_accident.sql",
       "domain": "occupational_accident",
       "version": "2025.1",
